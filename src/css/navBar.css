@@ -1,0 +1,56 @@
+.barra-navegacion{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2rem;
+    height: 10rem;
+}
+
+.links {
+    display: flex;
+    gap: 6rem;
+    list-style: none;
+}
+
+.link {
+    text-decoration: none;
+    transition: color .3s ease;
+    font-size: 1.9rem;
+}
+
+.link:hover{
+    color: var(--text-light);
+}
+
+.icons{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4rem;
+}
+
+.icons i{
+    font-size: 2.6rem;
+    cursor: pointer;
+}
+
+.fa-cart-shopping{
+    position: relative;
+}
+
+.cantidad-carrito{
+    position: absolute;
+    top: -1.2rem;
+    right: -1rem;
+    color: var(--text);
+    height: 2rem;
+    width: 2rem;
+    background-color:  #000d;
+    border-radius: 50%;
+    font-size: 1.6rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--card);
+}

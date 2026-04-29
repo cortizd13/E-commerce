@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrito</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/css/style.css">
+</head>
+<body>
+    <header id="header" class="header"></header>
+
+    <main class="carrito-principal">
+
+        <section class="carrito-section">
+            <div class="carrito-header">
+                <h1>Tu carrito</h1>
+                <button class="btn-vaciar" id="btn-vaciar">
+                    <i class="fa-solid fa-trash"></i> Vaciar carrito
+                </button>
+            </div>
+
+            <!-- Lista de productos -->
+            <div class="carrito-lista" id="carrito-lista">
+                <!-- Se renderiza con JS -->
+            </div>
+
+            <a href="../pages/Productos.html" class="carrito-seguir">
+                <i class="fa-solid fa-arrow-left"></i> Seguir comprando
+            </a>
+        </section>
+
+        <aside class="carrito-resumen">
+            <h2>Resumen del pedido</h2>
+            <div class="resumen-fila">
+                <span>Subtotal</span>
+                <span id="subtotal">$0.00</span>
+            </div>
+            <div class="resumen-fila">
+                <span>Envío</span>
+                <span class="envio-gratis">Gratis</span>
+            </div>
+            <div class="resumen-fila resumen-total">
+                <span>Total</span>
+                <span id="total">$0.00</span>
+            </div>
+            <button class="btn btn-finalizar">Finalizar compra</button>
+            <div class="pago-seguro">
+                <i class="fa-solid fa-shield-halved"></i> Pago seguro
+            </div>
+        </aside>
+
+    </main>
+
+    <script src="../src/js/navBar.js"></script>
+    <script src="../src/js/carrito.js"></script>
+</body>
+</html>
