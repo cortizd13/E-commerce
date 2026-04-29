@@ -1,0 +1,21 @@
+contact-page { display: none; padding: 2rem 2rem 3rem; }
+  .contact-page.active { display: block; }
+  .contact-layout { display: grid; grid-template-columns: 1fr 1.2fr; gap: 3rem; margin-top: 1.5rem; }
+  .contact-info h1 { font-size: 1.8rem; font-weight: 800; margin-bottom: .6rem; }
+  .contact-info p { color: var(--text-light); line-height: 1.7; margin-bottom: 2rem; }
+  .contact-item { display: flex; align-items: flex-start; gap: 1rem; margin-bottom: 1.4rem; }
+  .contact-icon {
+    width: 42px; height: 42px;
+    background: #EEF2FF;
+    border-radius: 10px;
+    display: flex; align-items: center; justify-content: center;
+    flex-shrink: 0;
+    color: var(--primary);
+  }
+  .contact-item h4 { font-size: .92rem; font-weight: 700; margin-bottom: .2rem; }
+  .contact-item p { font-size: .88rem; color: var(--text-light); margin-bottom: 0; }
+ 
+  .contact-form { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 2rem; }
+  .contact-form h2 { font-size: 1.2rem; font-weight: 700; margin-bottom: 1.5rem; }
+  .form-2col { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+  textarea.form-input { resize: vertical; min-height: 110px; }

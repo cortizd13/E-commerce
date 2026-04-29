@@ -1,0 +1,16 @@
+.detalle-principal{
+     margin-bottom: 4rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5rem;
+    
+}
+
+
+.detalle-producto{
+    max-width: 130rem;
+    width: 100%;
+    display: flex;
+}

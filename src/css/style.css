@@ -1,0 +1,72 @@
+@import url("/src/css/navBar.css");
+@import url("/src/css/login.css");
+@import url("/src/css/contacto.css");
+@import url("/src/css/index.css");
+@import url("/src/css/productos.css");
+@import url("/src/css/detalleProducto.css");
+@import url("/src/css/carrito.css");
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+  --primary: #6C63FF;
+  --primary-hover: #574FD6;
+  --bg: #F8FAFC;
+  --card: #FFFFFF;
+  --text: #111827;
+  --text-light: #6B7280;
+  --border: #E5E7EB;
+}
+
+html{
+    font-size: 62.5%;
+}
+
+body{
+    font-size: 1.8rem;
+    background-color: var(--bg);
+    color: var(--text);
+    margin-top: 10rem;
+}
+
+.header{
+    width: 100%;
+    background-color: var(--card);
+    border: 1px solid var(--border);
+    position: fixed;
+    top: 0;
+    right: 0;
+}
+
+/* ─── TOAST ─── */
+.toast-carrito {
+    position: fixed;
+    bottom: 3rem;
+    right: 3rem;
+    background-color: var(--text);
+    color: #fff;
+    padding: 1.2rem 2rem;
+    border-radius: 0.8rem;
+    font-size: 1.6rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    box-shadow: 0 8px 24px rgba(0,0,0,.15);
+    z-index: 9999;
+    opacity: 0;
+    transform: translateY(2rem);
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.toast-carrito i {
+    color: #34D399;
+}
+
+.toast-carrito.toast-show {
+    opacity: 1;
+    transform: translateY(0);
+}
